@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>نظّملي · Nazzemli</title>
+<meta name="description" content="نظّملي: تطبيق مجاني ومفتوح المصدر لتنظيم المهام والأفكار ومتابعة الفريق، للموبايل والكمبيوتر.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header>
+    <img src="assets/icon.png" alt="شعار نظّملي">
+    <h1>نظّملي</h1>
+  </header>
+  <p class="lead">تطبيق مجاني ومفتوح المصدر لتنظيم الأفكار والمهام والأخطاء ومتابعة الفريق. بيحكي عربي، وبيفهم «بكرا الساعة خمسة ونص»، وبياناتك بتضل على جهازك.</p>
+  <div class="btns">
+    <a class="btn js-release" href="#">نزّل للموبايل (Android)</a>
+    <a class="btn ghost js-release" href="#">نزّل للكمبيوتر (Windows)</a>
+    <a class="btn ghost js-repo" href="#">الكود على GitHub</a>
+  </div>
+
+  <img class="shots" src="assets/screens.jpg" alt="شاشات تطبيق نظّملي">
+
+  <h2>شو بيعمل</h2>
+  <div class="grid">
+    <div class="card"><b>كتابة سريعة وبالصوت</b><br>احكي المهمة وبيفهم الموعد والأولوية والمشروع والشخص.</div>
+    <div class="card"><b>تذكيرات ما بتضيع</b><br>تنبيهات قبل الديدلاين ورسالة الصبح بمهام اليوم.</div>
+    <div class="card"><b>مشاريع وفريق</b><br>تابع شو بانتظار مين، وابعت المهمة على واتساب أو برمز QR.</div>
+    <div class="card"><b>مزامنة بين أجهزتك</b><br>بين الموبايل والكمبيوتر على نفس الشبكة، أو عبر Google Drive مشفّرة.</div>
+  </div>
+
+  <h2>خصوصيتك</h2>
+  <p>ما في سيرفر لإلنا ولا حساب. مهامك محفوظة على جهازك، والمزامنة عبر Google Drive بتنحفظ مشفّرة بمجلد مخفي بحسابك إنت. التفاصيل بـ <a href="privacy.html">سياسة الخصوصية</a>.</p>
+
+  <div class="en">
+    <h2>Nazzemli</h2>
+    <p>A free, open-source app for tasks, ideas, bugs and team follow-ups, for Android and Windows. Arabic-first, with voice input that understands natural dates. Your data stays on your devices; optional Google Drive sync is end-to-end encrypted in your own hidden app folder. See the <a href="privacy.html">privacy policy</a>.</p>
+  </div>
+
+  <footer>
+    نظّملي · تصميم وتطوير المهندس محمد نور الديب · <a href="privacy.html">سياسة الخصوصية</a> · <a class="js-repo" href="#">GitHub</a>
+  </footer>
+</main>
+<script>
+  // Works for any GitHub Pages address: https://<user>.github.io/<repo>/
+  (function () {
+    var user = location.hostname.split('.')[0];
+    var repo = location.pathname.split('/').filter(Boolean)[0] || 'nazzemli';
+    var base = 'https://github.com/' + user + '/' + repo;
+    document.querySelectorAll('.js-repo').forEach(function (a) { a.href = base; });
+    document.querySelectorAll('.js-release').forEach(function (a) { a.href = base + '/releases/latest'; });
+  })();
+</script>
+</body>
+</html>
