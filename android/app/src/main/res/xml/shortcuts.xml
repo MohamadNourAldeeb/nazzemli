@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- أهداف المشاركة المباشرة: "نظّملي: للوارد" و "نظّملي: مهمة لـ سامر" بأول قائمة المشاركة -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <share-target android:targetClass="com.nazzemli.app.MainActivity">
+        <data android:mimeType="text/plain" />
+        <data android:mimeType="audio/*" />
+        <data android:mimeType="image/*" />
+        <category android:name="com.nazzemli.app.category.SHARE" />
+    </share-target>
+</shortcuts>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">نظّملي</string>
+    <string name="widget_desc">اكتب فكرة أو مهمة بثانية</string>
+    <string name="today_widget_desc">مهام اليوم والمتأخرة، وأنجزها من الشاشة الرئيسية</string>
+</resources>
